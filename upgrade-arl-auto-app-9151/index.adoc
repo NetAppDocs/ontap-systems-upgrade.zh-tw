@@ -30,15 +30,7 @@ NOTE: 您不能使用此程序升級 MetroCluster FC 或 IP 組態。若要升�
 * 此程序相當複雜、假設您具備進階ONTAP 的功能不完整的管理技能。您還必須閱讀並理解link:guidelines_for_upgrading_controllers_with_arl.html["使用 ARL 升級控制器的指南"]和link:overview_of_the_arl_upgrade.html["ARL 升級序列"]在開始升級之前。
 * 此程序假設更換的控制器硬體是新的、而且尚未使用。此程序不包含使用命令準備使用的控制器所需的步驟 `wipeconfig` 。如果之前使用過更換控制器硬體、您必須聯絡技術支援部門。
 * 您可以使用此程序來升級具有兩個以上節點之叢集中的控制器硬體、不過您需要針對叢集中的每個高可用度（HA）配對分別執行此程序。
-* 當您升級至 ONTAP 9.15.1 或更新版本所推出的系統時， ONTAP 會轉換現有磁碟區的儲存效率，並套用利用硬體卸載功能的新儲存效率功能。這是一個自動背景程序、對系統沒有明顯的效能影響。
-+
-** 對於 AFF A20 ， AFF A30 ， AFF A50 ， ONTAP ， AFF A90 ， AFF A1K ， AFF C30 ， AFF C60 和 AFF C80 系統， AFF A70 會轉換所有現有精簡配置磁碟區的儲存效率，包括不使用儲存效率的磁碟區。
-** 對於 FAS70 和 FAS90 系統、 ONTAP 只會轉換現有精簡配置的磁碟區的儲存效率、這些磁碟區在升級之前已啟用儲存效率。
-
-
-+
-link:https://docs.netapp.com/us-en/ontap/concepts/builtin-storage-efficiency-concept.html["深入瞭解儲存效率"^]。
-
+* 當您從不支援 QuickAssist Technology（QAT）的系統升級至支援的系統時，ONTAP 會使用專用卸載處理器，將現有 Volume 的儲存效率從 8k 具調適能力的壓縮轉換為 32k 資料壓縮。QAT 是專用卸載處理器儲存效率所必需的，且在支援的系統上預設為啟用。link:https://docs.netapp.com/us-en/ontap/concepts/builtin-storage-efficiency-concept.html["深入瞭解支援 QAT 和專用卸載處理器儲存效率的系統"^]。
 * AFF A20 ， AFF A50 ， AFF A70 ， AFF A90 ， AFF A1K ， FAS70 和 FAS90 系統共享 100GbE 網路連接埠，可同時用於叢集和 HA 連線。這些系統可支援 10GbE 或 25GbE 叢集連線至傳統叢集交換器；不過、 NetApp 建議在不再需要 10GbE 和 25GbE 交換器時、更新至 100GbE 叢集速度。如需詳細資訊、請參閱下列知識庫文章：
 +
 --

@@ -3499,7 +3499,6 @@
   <block id="c773b38bfd21b7a35d0d8783b04fa05f" category="inline-link">使用Volume Move start命令在現有磁碟區上啟用加密</block>
   <block id="666b05db74464377ceeeff39f469bcde" category="paragraph"><block ref="e31e4085164f9a5d9e1c0ec1ca25fc65" prefix="" category="inline-code"></block></block>
   <block id="214d6a2680fcbe83e2c825740dae5888" category="admonition">如果您的儲存組態包含已啟用加密的磁碟區、請遵循中的步驟<block ref="f72c159bffbf92db3704805be06f351f" category="inline-link-rx"></block> 以移動這些磁碟區。</block>
-  <block id="d59048f21fd887ad520398ce677be586" category="inline-link-macro">深入瞭解</block>
   <block id="7fbeff1dd4b772a22c3163f4be820b9c" category="cell">AFF A220 已設定為 ASA</block>
   <block id="ac8778c8e9d09a5fbedc8eed17a252ae" category="cell">AFF A700 設定為 ASA</block>
   <block id="0814a528a6e09bdfa454da4598d03b6a" category="cell">ASA A150</block>
@@ -3938,8 +3937,6 @@
   <block id="17ff48b429522b181dd38c99ad361c90" category="section-title">連線至交換器連接的叢集</block>
   <block id="ac431d04c49bd36c09bfbc24a8f894f9" category="inline-link-macro">NetApp Bug Online Bug ID CONTAP-166978</block>
   <block id="f24d3bbf01666420670f76d88d0728aa" category="paragraph">如果無法將現有節點上的 e0a 或 e0b 叢集連接埠連結至新節點上的叢集連接埠、請參閱 <block ref="7be812dd65bbd3f39bbb06fd50caac76" category="inline-link-macro-rx"></block>。</block>
-  <block id="33bb7bcaf48f0fdda36a26455a40a230" category="inline-link-macro">深入瞭解儲存效率</block>
-  <block id="6d6b534c9b53f9b5663ea4448a9c5c5a" category="paragraph"><block ref="7e7ac2ea54718abbfde88230c884c797" category="inline-link-macro-rx"></block>。</block>
   <block id="2b05a3de35946226b44f265788b807c9" category="cell">從 ONTAP 開始支援 ...</block>
   <block id="8643f1ec20c68bd9122a5e9c431fe6fe" category="cell">FAS70 、 FAS90</block>
   <block id="1a6c927dff2b4164c21b2d570f87ed5c" category="cell">9.15.1P3</block>
@@ -3950,7 +3947,6 @@
   <block id="6a171bc0a83fdc8cf2cad914f26e60f7" category="inline-image-macro">使用 node3 和 node4 替換 node1 和 node2</block>
   <block id="3aaf8e09b00062e6ef2a6306db035456" category="paragraph"><block ref="3aaf8e09b00062e6ef2a6306db035456" category="inline-image-macro-rx" type="image"></block></block>
   <block id="ab209cb8d12b2f480578b4949df8aaa0" category="paragraph"><block ref="ab209cb8d12b2f480578b4949df8aaa0" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="75b20a9dfdabc84f9f91512eb8cfbda8" category="list-text">對於 FAS70 和 FAS90 系統、 ONTAP 只會轉換現有精簡配置的磁碟區的儲存效率、這些磁碟區在升級之前已啟用儲存效率。</block>
   <block id="062789e6044bfae1e66a58c85ebf5281" category="paragraph"><block ref="062789e6044bfae1e66a58c85ebf5281" category="inline-image-macro-rx" type="image"></block></block>
   <block id="f52cbea23351114ee0b3b28c1c53db00" category="paragraph"><block ref="f52cbea23351114ee0b3b28c1c53db00" category="inline-image-macro-rx" type="image"></block></block>
   <block id="52c65abc1d4cdef95969c778420220da" category="paragraph">使用 ARL 、您可以將非根集合體從原始節點移轉至同一個叢集中的新節點、以不中斷營運的方式升級執行 ONTAP 的一對節點上的控制器硬體。在升級期間、可存取所要升級節點上的資料。</block>
@@ -4013,8 +4009,6 @@
   <block id="e0d8a184e851ebead0da8ef2d160d077" category="cell">AFF C800</block>
   <block id="1f402faca892747a0f6cddf437d1f59d" category="admonition">不支援 ASA 升級至 ASA R2 更換系統。如需將資料從 ASA 移轉至 ASA R2 系統的相關資訊，請參閱<block ref="1aa51bb167bf6182c65d56fb25d15ddf" category="inline-link-macro-rx"></block>。</block>
   <block id="730be9363075afaad4bc7b65f4d050bf" category="admonition">不支援 ASA 升級至 ASA R2 更換系統。如需將資料從 ASA 移轉至 ASA R2 的相關資訊，請參閱<block ref="1aa51bb167bf6182c65d56fb25d15ddf" category="inline-link-macro-rx"></block>。</block>
-  <block id="9903e8198da89233d9c0b5d62c39d3f4" category="list-text">當您升級至 ONTAP 9.15.1 或更新版本所推出的系統時， ONTAP 會轉換現有磁碟區的儲存效率，並套用利用硬體卸載功能的新儲存效率功能。這是一個自動背景程序、對系統沒有明顯的效能影響。</block>
-  <block id="8563635251febb88efccfa4dc597ac2c" category="list-text">對於 AFF A20 ， AFF A30 ， AFF A50 ， AFF A70 ， AFF A90 ， AFF A1K ， ONTAP C30 ， AFF C60 和 AFF C80 ， AFF 會轉換所有現有精簡配置磁碟區的儲存效率，包括不使用儲存效率的磁碟區。</block>
   <block id="18d67a42853f70b2875eaf5e8cb56d86" category="inline-link-macro">使用「系統控制器更換」命令來升級 ONTAP 9.15.1 及更新版本中引進的控制器硬體</block>
   <block id="cc6089132b9a5e4af29a76834480cc1a" category="cell">AFF A50</block>
   <block id="0bd0e673df4c14cae45a11fac30c530b" category="cell">9.16.1.</block>
@@ -4049,7 +4043,6 @@
   <block id="272a450c6ea3defcd086653ca258b1fa" category="cell">AFF C250 ^1^</block>
   <block id="97e088aeca6a3e2a2bc17350f34b7218" category="cell">AFF A250 ^1^</block>
   <block id="b2814657dfac1dabde77f882a020a961" category="cell">AFF C800 ^1^</block>
-  <block id="7a18c9d9684dbe0ff71dd38b402919ff" category="paragraph">^1^ 當您升級至 ONTAP 9.15.1 或更新版本所推出的系統時， ONTAP 會轉換所有現有精簡配置磁碟區的儲存效率，包括不使用儲存效率的磁碟區，並套用利用硬體卸載功能的新儲存效率功能。這是一個自動背景程序、對系統沒有明顯的效能影響。<block ref="7746afbac27a580f36b90211e9daf7d0" category="inline-link-rx"></block></block>
   <block id="8779820ede180142ea9a886915bf8d48" category="paragraph">NetApp 強烈建議您在舊系統和更換系統上使用相同的 ONTAP 版本。</block>
   <block id="adc0572a61ebaa9af4ad0a72888c0550" category="paragraph">在過程中、您會使用更換的控制器硬體來升級原始的控制器硬體、以重新定位非根集合體的擁有權。您可以在舊控制器節點之間移轉非根集合體。安裝替換節點之後，您可以將非根節點集合體從舊控制器節點移轉至替換的控制器節點。您可以在升級程序期間存取所升級節點上的資料。您也可以在繼續進行時、在叢集中的節點之間移轉資料生命量。</block>
   <block id="609e41181c8aa12d98f7504b88c82f1b" category="paragraph">您所更換的控制器硬體取決於現有的系統機型類型：</block>
@@ -4097,7 +4090,6 @@
   <block id="2102d82fe428d3bed4a9ceb68e9e0f82" category="paragraph">^1^ 若要升級至 AFF A20 ，您必須先將 AFF A150 或 AFF A220 轉換成 DS224C 機櫃，方法是將控制器模組與 IOM12 模組交換。請參閱。 <block ref="171f0c02e855777efc31bfbf778d3eb2" category="inline-link-macro-rx"></block></block>
   <block id="db5b0d637083aecc613ebcf8c6de30c8" category="paragraph">^2^ AFF A20 ， AFF A50 ， AFF A70 和 AFF A90 是整合式系統，在 HA 組態中有兩個控制器，在單一機箱中有內建磁碟：</block>
   <block id="378260d1609d9b96d53d9fcd976221f0" category="list-text">您正在執行下列其中一項升級：</block>
-  <block id="967121583f4d2a0229d569d3b7b97f41" category="list-text">對於 AFF A20 ， AFF A30 ， AFF A50 ， ONTAP ， AFF A90 ， AFF A1K ， AFF C30 ， AFF C60 和 AFF C80 系統， AFF A70 會轉換所有現有精簡配置磁碟區的儲存效率，包括不使用儲存效率的磁碟區。</block>
   <block id="fcc98da30f9fe94aaa635e6381b72554" category="list-text">AFF A20 ， AFF A50 ， AFF A70 ， AFF A90 ， AFF A1K ， FAS70 和 FAS90 系統共享 100GbE 網路連接埠，可同時用於叢集和 HA 連線。這些系統可支援 10GbE 或 25GbE 叢集連線至傳統叢集交換器；不過、 NetApp 建議在不再需要 10GbE 和 25GbE 交換器時、更新至 100GbE 叢集速度。如需詳細資訊、請參閱下列知識庫文章：</block>
   <block id="d403eb5d1a3dd37e397850942a0e2aa1" category="paragraph">AFF A20 系統可共用 10GbE 和 25GbE 網路連接埠，用於叢集和 HA 連線。這是 AFF A20 系統唯一支援的網路連接埠叢集連線。</block>
   <block id="1e08e52a85eb1ffb2284468e3498db1d" category="sidebar">更換 AFF A250 或 AFF C250</block>
@@ -5602,4 +5594,11 @@
   <block id="e25c139136794abce425d3fa0a956e7c" category="list-text">將 node2 叢集 LIF 遷移到 node2 叢集連接埠：</block>
   <block id="0038bfbc8a298594554dbee7e17ca566" category="paragraph"><block ref="2206b486a3e9547383ad932f7fc33509" prefix="" category="inline-code"></block></block>
   <block id="d4ca4de004c509fdca6f6baba9d067b3" category="cell">9.11.1 或更新版本</block>
+  <block id="7fb1ba83d620810ba785533f8ed257ed" category="inline-link-macro">增加 Volume 的作用中檔案系統大小</block>
+  <block id="dc409ddc5e4f57b2644cd47372db8131" category="list-text">如果您正在執行 ONTAP 9.19.1 或更早版本，並且要將 Volume 從使用 8k 具調適能力的壓縮的系統移至支援 QuickAssist 技術和 32k 壓縮的系統，您應該在移動 Volume 之前 <block ref="96cbc197af761b2cc9ca734707c09858" category="inline-link-macro-rx"></block>。</block>
+  <block id="bf7c7f7216ea3bf75b02bfda9e209e05" category="inline-link-macro">支援 QuickAssist 技術和 32k 壓縮的 AFF 和 FAS 平台</block>
+  <block id="59067254bf7855a2d4c1f8c71bf9a19a" category="paragraph">瞭解 <block ref="f446cfe4c97b4e0d530301180785c538" category="inline-link-macro-rx"></block></block>
+  <block id="6d63312a8ff864202d7db9632f0c3194" category="inline-link-macro">深入瞭解支援 QAT 和專用卸載處理器儲存效率的系統</block>
+  <block id="84bc98f81c562505a3343c90d0f0dcc2" category="list-text">當您從不支援 QuickAssist Technology（QAT）的系統升級至支援的系統時，ONTAP 會使用專用卸載處理器，將現有 Volume 的儲存效率從 8k 具調適能力的壓縮轉換為 32k 資料壓縮。QAT 是專用卸載處理器儲存效率所必需的，且在支援的系統上預設為啟用。<block ref="9b7428bc8fa4ce8b620bca09c918bec9" category="inline-link-macro-rx"></block>。</block>
+  <block id="4686d3dbd1aa1112fd72f18713f6174d" category="paragraph">^1^ 當您從不支援 QuickAssist Technology （QAT） 的系統升級至支援的系統時， ONTAP 會使用專用卸載處理器，將現有 Volume 的儲存效率從 8k 具調適能力的壓縮轉換為 32k 資料壓縮。QAT 是專用卸載處理器儲存效率所必需的，並且在支援的系統上預設為啟用<block ref="9b7428bc8fa4ce8b620bca09c918bec9" category="inline-link-macro-rx"></block>。</block>
 </blocks>

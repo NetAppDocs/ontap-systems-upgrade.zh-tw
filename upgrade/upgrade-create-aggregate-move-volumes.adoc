@@ -14,6 +14,10 @@ summary: 您至少在每個新節點上建立一個集合體、以儲存您要�
 您至少在每個新節點上建立一個集合體、以儲存您要從原始節點移動的磁碟區。您必須為每個磁碟區識別一個集合體、然後分別移動每個磁碟區。
 
 .開始之前
+* 如果您正在執行 ONTAP 9.19.1 或更早版本，並且要將 Volume 從使用 8k 具調適能力的壓縮的系統移至支援 QuickAssist 技術和 32k 壓縮的系統，您應該在移動 Volume 之前 link:https://docs.netapp.com/us-en/ontap/volumes/increase-volume-active-file-system-size.html["增加 Volume 的作用中檔案系統大小"^]。
++
+瞭解 link:https://docs.netapp.com/us-en/ontap/concepts/builtin-storage-efficiency-concept.html["支援 QuickAssist 技術和 32k 壓縮的 AFF 和 FAS 平台"^]
+
 * 必須先初始化資料保護鏡射關係、才能移動磁碟區。
 +
 https://docs.netapp.com/us-en/ontap/data-protection-disaster-recovery/index.html["尋找所需的資料保護程序"^]。

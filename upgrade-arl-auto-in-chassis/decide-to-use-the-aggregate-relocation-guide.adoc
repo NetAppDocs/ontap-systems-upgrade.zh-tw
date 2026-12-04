@@ -132,7 +132,7 @@ CAUTION: 此程序嚴格適用於以下升級組態。請勿使用此程序在�
 
 | FAS9000 | FAS9500 | 9.10.1 P10 、 9.11.1P6 及更新版本 
 |===
-^1^ 當您升級至 ONTAP 9.15.1 或更新版本所推出的系統時， ONTAP 會轉換所有現有精簡配置磁碟區的儲存效率，包括不使用儲存效率的磁碟區，並套用利用硬體卸載功能的新儲存效率功能。這是一個自動背景程序、對系統沒有明顯的效能影響。 https://docs.netapp.com/us-en/ontap/concepts/builtin-storage-efficiency-concept.html["深入瞭解"^]
+^1^ 當您從不支援 QuickAssist Technology （QAT） 的系統升級至支援的系統時， ONTAP 會使用專用卸載處理器，將現有 Volume 的儲存效率從 8k 具調適能力的壓縮轉換為 32k 資料壓縮。QAT 是專用卸載處理器儲存效率所必需的，並且在支援的系統上預設為啟用link:https://docs.netapp.com/us-en/ontap/concepts/builtin-storage-efficiency-concept.html["深入瞭解支援 QAT 和專用卸載處理器儲存效率的系統"^]。
 
 ^2^ AFF A200 和 FAS2620 系統不支援高於 9.11.1 的 ONTAP 版本。
 
